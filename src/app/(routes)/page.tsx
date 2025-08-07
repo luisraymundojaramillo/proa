@@ -40,13 +40,13 @@ const dataCardsSumary = [
 ]
 
 
-const Homepage = () => {
+const Homepage = () => { 
   return (
 
         
 
     <div>
-      <div>HomePage</div>
+      <div>HomePage dashboard</div>
     {/* <div>
       <h2 className="text-2xl mb-4">Dashboard</h2>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3"> */}
